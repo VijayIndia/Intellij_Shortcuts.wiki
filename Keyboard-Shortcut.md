@@ -2,4 +2,7 @@
 
 **Test Coverage:** Ctrl+Shift+T
 
+**Running Test Method:** Ctrl+Shift+F10(Windows)
+
 **Creating Test Method:** Alt+Insert(Windows) ,Command+N(Mac)
+
