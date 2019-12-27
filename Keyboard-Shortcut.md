@@ -1,3 +1,3 @@
 **Format Code:** Ctrl+Shift+Alt+L
 
-**Test Coverage:** Shift+Ctrl+T
+**Test Coverage:** Ctrl+Shift+T
