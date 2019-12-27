@@ -1,8 +1,8 @@
-**Format Code:** Ctrl+Shift+Alt+L
+**Format Code:** Shift+Ctrl+Alt+L
 
-**Test Coverage:** Ctrl+Shift+T
+**Test Coverage:** Shift+Ctrl+T(Windows),Shift+Command+T(Mac)
 
-**Running Test Method:** Ctrl+Shift+F10(Windows),Ctrl+Shift+R(Mac)
+**Running Test Method:** Shift+Ctrl+F10(Windows),Shift+Ctrl+R(Mac)
 
 **Creating Test Method:** Alt+Insert(Windows) ,Command+N(Mac)
 
