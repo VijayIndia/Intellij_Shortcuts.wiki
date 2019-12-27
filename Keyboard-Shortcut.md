@@ -1,8 +1,8 @@
-**Format Code:** Shift+Ctrl+Alt+L
+|Operation Name| Windows| Mac |
+|--------------|--------|-----|
+|Format Code||Shift+Ctrl+Alt+L|
+|Test Coverage|Shift+Ctrl+T|Shift+Command+T|
+|Running Test Method|Shift+Ctrl+F10|Shift+Ctrl+R|
+|Creating Test Method|Alt+Insert|Command+N|
 
-**Test Coverage:** Shift+Ctrl+T(Windows),Shift+Command+T(Mac)
-
-**Running Test Method:** Shift+Ctrl+F10(Windows),Shift+Ctrl+R(Mac)
-
-**Creating Test Method:** Alt+Insert(Windows) ,Command+N(Mac)
 
