@@ -5,3 +5,4 @@
 |GsonFormatPlus|Converting json to Pojo |
 |Key Promoter X|It will show the shortcut of commands|
 |GenerateAllSetter|Populating values for setter commands in one click|
+|Sequence Diagram|Viewing Sequence diagram for Code|
